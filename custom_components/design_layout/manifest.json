@@ -1,0 +1,14 @@
+{
+  "domain": "design_layout",
+  "name": "DesignLayout",
+  "codeowners": ["@marcobackup"],
+  "config_flow": true,
+  "dependencies": ["frontend", "http"],
+  "documentation": "https://github.com/marcobackup/DesignLayout",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/marcobackup/DesignLayout/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.1.0"
+}
